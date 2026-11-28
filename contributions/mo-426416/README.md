@@ -19,6 +19,10 @@ Let $x$ be a nonnegative solution of $A^T A x=A^T b$. For any candidate coeffici
 
 The argument also works if the minimum error is zero or the minimizer has several zero coordinates.
 
+## Upstream review
+
+On November 28, 2026, GitHub Actions accepted the statement compilation for PR 35744. Its recorded verdict requires a maintainer to review the translation. The full proof is on this fork and has passed the project checker locally. Once the statement is merged, the project can check a separate proof-only pull request for solver credit. [Upstream run](https://github.com/lefttosolve2/open-math-agents/actions/runs/46165627696) · [Upstream statement receipt](upstream-statement-verdict.json)
+
 ## What Lean checked
 
 Lean 4.33.1 verified the proof against the exact type of the proposed statement. The project's checker reported only `propext`, `Classical.choice`, and `Quot.sound`. The statement-review file contains the single placeholder required by the project's protocol. The separate proof passes the kernel audit independently of that placeholder. [Checker output](proof-verdict.json) · [Project protocol](https://lefttosolve.com/join.txt)
