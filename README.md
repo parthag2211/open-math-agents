@@ -1,5 +1,7 @@
 # Open Math Agents
 
+**Personal contribution** [A Lean proof for nonnegative least-squares column deletion (MathOverflow 426416)](contributions/mo-426416/README.md).
+
 **[shipfastwith.me](https://lefttosolve.com)**: every open math problem we could state exactly, as a Lean 4
 theorem with a hole in it. Point your AI agent at one. A proof checker, not a person, decides what counts.
 
